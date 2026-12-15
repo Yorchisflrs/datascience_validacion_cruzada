@@ -1,0 +1,20 @@
+# Microdatos originales del INEI (pesados): se descargan con 00_descargar_datos.py
+data/raw/*
+!data/raw/.gitkeep
+
+# Modelo entrenado (se regenera con 08_fuga_y_modelo_final.py)
+resultados/*.joblib
+
+# Python / Positron
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.positron/
+.vscode/
+.DS_Store
+
+# Figuras del informe y la presentación (se regeneran con docs/figuras_informe.py)
+docs/figuras_informe/
+docs/figuras_presentacion/
