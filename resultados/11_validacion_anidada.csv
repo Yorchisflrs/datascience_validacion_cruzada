@@ -1,0 +1,6 @@
+pliegue_externo,mejores_hiperparametros,error_interno_del_ganador,error_externo
+1,"{""modelo__max_depth"": 8, ""modelo__min_samples_leaf"": 5}",0.18617235556054917,0.17904511442422155
+2,"{""modelo__max_depth"": 8, ""modelo__min_samples_leaf"": 1}",0.18319075910906887,0.17965646651391157
+3,"{""modelo__max_depth"": 8, ""modelo__min_samples_leaf"": 1}",0.18471091308781976,0.17812914040298483
+4,"{""modelo__max_depth"": null, ""modelo__min_samples_leaf"": 5}",0.18798885556561284,0.18314318098748056
+5,"{""modelo__max_depth"": null, ""modelo__min_samples_leaf"": 5}",0.17994589442507908,0.19867947957475482
